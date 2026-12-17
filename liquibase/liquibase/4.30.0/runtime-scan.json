@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 2,
-  "CreatedAt": "2026-12-16T19:49:20Z",
+  "CreatedAt": "2026-12-17T16:23:55Z",
   "ArtifactName": "liquibase/liquibase:4.30.0",
   "ArtifactType": "container_image",
   "Scanner": {
